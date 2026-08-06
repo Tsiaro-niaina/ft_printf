@@ -40,7 +40,7 @@ Include the header in your C file:
 
 Compile your program with the library:
 ```bash
-cc -Wall -Wextra -Werror your_file.c libftprintf.a -o your_program
+cc -Wall -Wextra -Werror ft_printf.c libftprintf.a -o ft_printf
 ```
 
 Example:
@@ -114,25 +114,6 @@ ft_printf/
 - [Variadic functions in C](https://www.gnu.org/software/libc/manual/html_node/Variadic-Functions.html) - GNU C Library manual
 - [Understanding printf internals](https://www.cypress.com/file/54761/download) - Deep dive into printf implementation
 
-### AI Usage
-
-AI (Claude) was used as a **learning assistant and code reviewer** for this project:
-
-**Tasks where AI was used:**
-- **Conceptual understanding**: Explaining how `va_list`, `va_start`, `va_arg`, and `va_end` work
-- **Algorithm optimization**: Suggesting the generic base conversion approach instead of separate functions for each format
-- **Documentation**: Assisting with README structure and technical explanations
-
-**Parts developed with AI guidance:**
-- Error handling strategies (NULL checks, type casting)
-
-**Parts developed independently:**
-- All actual C code implementation
-- Testing and debugging
-- Makefile configuration
-- Final integration and validation
-
-AI was used as a **teaching tool** to understand concepts before implementation, not to generate ready-made code. The learning process focused on understanding *why* certain approaches work rather than copying solutions.
 
 ## Features
 
