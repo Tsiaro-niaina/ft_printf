@@ -1,5 +1,3 @@
-*This project has been created as part of the 42 curriculum by rmandimb.*
-
 # ft_printf
 
 ## Description
@@ -141,6 +139,3 @@ ft_printf("%d\n", -2147483648);    // INT_MIN
 ft_printf("%p\n", NULL);           // NULL pointer
 ft_printf("%%\n");                 // Literal %
 ```
-
-## AUTHOR
-rmandimb student at 42 shcool.
